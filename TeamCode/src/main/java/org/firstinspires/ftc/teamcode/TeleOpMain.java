@@ -58,6 +58,7 @@ public class TeleOpMain extends CyberKnightsOpMode {
             // Shooter
             shooter.adjustYaw(shooter.getMoveAmount(gamepad2.left_stick_x), motors.launchYaw);
             shooter.setVelocity(motors.flywheel, gamepad2.right_bumper);
+            shooter.setReverseVelocity(motors.flywheel,gamepad2.left_bumper);
 
             //runTransportAndShooter(gamepad2.left_bumper);
             sleep(100);

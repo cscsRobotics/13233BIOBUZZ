@@ -75,6 +75,9 @@ public class ShooterControls {
     public void setVelocity(DcMotorEx flywheel, boolean isActive) {
         flywheel.setVelocity((isActive) ? 6000 : 0);
     }
+    public void setReverseVelocity(DcMotorEx flywheel, boolean isActive) {//reverse button if ball gets stuck in throat
+        flywheel.setVelocity((isActive) ? -6000 : 0);
+    }
 
     public void adjustYaw(int input, DcMotor motor) {
         // resets each time the function is called
