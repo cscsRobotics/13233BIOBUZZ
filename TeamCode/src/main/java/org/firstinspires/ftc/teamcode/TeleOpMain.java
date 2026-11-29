@@ -49,7 +49,7 @@ public class TeleOpMain extends CyberKnightsOpMode {
             // runs the intake based on these settings
             intake.toggle(gamepad2.a, gamepad2.x);
 
-            transport.run(gamepad2.dpad_down, gamepad2.dpad_up);
+            transport.run(gamepad2.dpad_up, gamepad2.dpad_down);
             //transport.run(false, gamepad2.dpad_down);
 
             // Hold X to run the flicker forward, hold Y to run it in reverse
