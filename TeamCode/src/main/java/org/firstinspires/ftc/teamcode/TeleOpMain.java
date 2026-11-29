@@ -49,7 +49,7 @@ public class TeleOpMain extends CyberKnightsOpMode {
             // runs the intake based on these settings
             intake.toggle(gamepad2.a, gamepad2.x);
 
-            transport.run(gamepad2.dpad_up, gamepad2.dpad_down);
+            transport.run(gamepad2.dpad_down, gamepad2.dpad_up);
             //transport.run(false, gamepad2.dpad_down);
 
             // Hold X to run the flicker forward, hold Y to run it in reverse
@@ -58,7 +58,7 @@ public class TeleOpMain extends CyberKnightsOpMode {
             // Shooter
             shooter.adjustYaw(shooter.getMoveAmount(gamepad2.left_stick_x), motors.launchYaw);
             shooter.setVelocity(motors.flywheel, gamepad2.right_bumper);
-            shooter.setReverseVelocity(motors.flywheel,gamepad2.left_bumper);
+            shooter.setReverseVelocity(motors.flywheel,gamepad2.left_bumper);//this broke the above code and i dont know why
 
             //runTransportAndShooter(gamepad2.left_bumper);
             sleep(100);
