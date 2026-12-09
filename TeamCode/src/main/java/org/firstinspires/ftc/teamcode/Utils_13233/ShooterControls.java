@@ -73,7 +73,7 @@ public class ShooterControls {
     }
 
     public void setVelocity(DcMotorEx flywheel, boolean isActive) {
-        flywheel.setVelocity((isActive) ? 6000 : 0);
+        flywheel.setVelocity((isActive) ? 1850 : 0);//THIS IS NOT RPM ITS TICKS. 2800==6000RPM
     }
     public void setReverseVelocity(DcMotorEx flywheel, boolean isActive) {//reverse button if ball gets stuck in throat
         flywheel.setVelocity((isActive) ? -6000 : 0);
@@ -89,6 +89,7 @@ public class ShooterControls {
 
         motor.setTargetPosition(yawTargetPos);
     }
+
 
     public void moveHood(double degrees) {
         hood.setPosition(degTo300DegServoPos(degrees));
