@@ -40,10 +40,10 @@ public class DriveControls {
         float backLeftPower = (forward + strafe - rotate) * (speed);
 
         // Set the power for each of the motors
-        motors.rightFront.setPower(frontRightPower);
-        motors.leftFront.setPower(frontLeftPower);
-        motors.rightBack.setPower(backRightPower);
-        motors.leftBack.setPower(backLeftPower);
+        motors.rf.setPower(frontRightPower);
+        motors.lf.setPower(frontLeftPower);
+        motors.rr.setPower(backRightPower);
+        motors.lr.setPower(backLeftPower);
 
         if (isJoystickInUse(controlLeftStickX, controlLeftStickY, controlRightStick)) {
             setDriveFloat();
@@ -92,20 +92,20 @@ public class DriveControls {
      * Sets all of the drive motors' zero power behavior to BRAKE
      */
     void setDriveBrake() {
-        motors.leftFront.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);
-        motors.rightFront.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);
-        motors.leftBack.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);
-        motors.rightBack.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);
+        motors.lf.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);
+        motors.rf.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);
+        motors.lr.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);
+        motors.rr.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);
     }
 
     /**
      * Sets all of the drive motors' zero power behavior to FLOAT
      */
     void setDriveFloat() {
-        motors.leftFront.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.FLOAT);
-        motors.rightFront.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.FLOAT);
-        motors.leftBack.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.FLOAT);
-        motors.rightBack.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.FLOAT);
+        motors.lf.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.FLOAT);
+        motors.rf.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.FLOAT);
+        motors.lr.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.FLOAT);
+        motors.rr.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.FLOAT);
     }
 
     /**
