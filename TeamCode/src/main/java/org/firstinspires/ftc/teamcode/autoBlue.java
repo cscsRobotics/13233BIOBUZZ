@@ -3,7 +3,7 @@ package org.firstinspires.ftc.teamcode;
 import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
 
 import org.firstinspires.ftc.teamcode.Utils_13233.CyberKnightsOpMode;
-@Autonomous(name = "autoBlue",group = "Auto")
+@Autonomous(name = "autoRightSide",group = "Auto")
 public class autoBlue extends CyberKnightsOpMode {
     @Override
     public void runOpMode() {
@@ -13,7 +13,7 @@ public class autoBlue extends CyberKnightsOpMode {
         if (opModeIsActive()) {
 
             drive.setPower(-1.0f, 0.0f, 0.0f, 0.0f);//drive foward
-            sleep(250);
+            sleep(170);
             drive.setPower(0.0f,0.0f,0.0f,0.0f);//stops
             drive.setPower(0.0f, -1.0f, 0.0f, 0.0f);//strafes to parking zone
             sleep(250);

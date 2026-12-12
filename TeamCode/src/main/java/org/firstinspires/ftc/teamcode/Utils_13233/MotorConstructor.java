@@ -19,10 +19,10 @@ import com.qualcomm.robotcore.hardware.Servo;
 public class MotorConstructor {
 
     // Drive Motor
-    public DcMotor leftFront;
-    public DcMotor rightFront;
-    public DcMotor leftBack;
-    public DcMotor rightBack;
+    public DcMotor lf;
+    public DcMotor rf;
+    public DcMotor lr;
+    public DcMotor rr;
 
     //Intake Motor
     public DcMotor intake;
@@ -43,16 +43,23 @@ public class MotorConstructor {
 
     public MotorConstructor(HardwareMap hardwareMap) {
         // Map main Drive Motors
+<<<<<<< HEAD
         leftFront = hardwareMap.get(DcMotor.class, "lf");
         rightFront = hardwareMap.get(DcMotor.class, "rf");
         leftBack = hardwareMap.get(DcMotor.class, "lr");
         rightBack = hardwareMap.get(DcMotor.class, "rr");
+=======
+        lf = hardwareMap.get(DcMotor.class, "lf");
+        rf = hardwareMap.get(DcMotor.class, "rf");
+        lr = hardwareMap.get(DcMotor.class, "lr");
+        rr = hardwareMap.get(DcMotor.class, "rr");
+>>>>>>> be6dc1d5456328336cd1a362e07a0e4dfd5c6cec
 
         // Set direction of the main drive motors
-        leftFront.setDirection(DcMotorSimple.Direction.FORWARD);
-        rightFront.setDirection(DcMotorSimple.Direction.REVERSE);
-        leftBack.setDirection(DcMotorSimple.Direction.FORWARD);
-        rightBack.setDirection(DcMotorSimple.Direction.REVERSE);
+        lf.setDirection(DcMotorSimple.Direction.FORWARD);
+        rf.setDirection(DcMotorSimple.Direction.REVERSE);
+        lr.setDirection(DcMotorSimple.Direction.FORWARD);
+        rr.setDirection(DcMotorSimple.Direction.REVERSE);
 
         // Intake
         intake = hardwareMap.get(DcMotor.class, "intake");
