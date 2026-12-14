@@ -43,17 +43,10 @@ public class MotorConstructor {
 
     public MotorConstructor(HardwareMap hardwareMap) {
         // Map main Drive Motors
-<<<<<<< HEAD
-        leftFront = hardwareMap.get(DcMotor.class, "lf");
-        rightFront = hardwareMap.get(DcMotor.class, "rf");
-        leftBack = hardwareMap.get(DcMotor.class, "lr");
-        rightBack = hardwareMap.get(DcMotor.class, "rr");
-=======
         lf = hardwareMap.get(DcMotor.class, "lf");
         rf = hardwareMap.get(DcMotor.class, "rf");
         lr = hardwareMap.get(DcMotor.class, "lr");
         rr = hardwareMap.get(DcMotor.class, "rr");
->>>>>>> be6dc1d5456328336cd1a362e07a0e4dfd5c6cec
 
         // Set direction of the main drive motors
         lf.setDirection(DcMotorSimple.Direction.FORWARD);

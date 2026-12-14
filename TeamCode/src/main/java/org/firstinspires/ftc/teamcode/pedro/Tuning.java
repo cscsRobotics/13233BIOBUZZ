@@ -2,9 +2,11 @@ package org.firstinspires.ftc.teamcode.pedro;
 import com.pedropathing.tuning.autotune.Procedure;
 import com.pedropathing.tuning.autotune.Tuner;
 import org.firstinspires.ftc.teamcode.pedro.procedures.MecanumTuner;
+import org.firstinspires.ftc.teamcode.pedro.procedures.FlywheelTuner;
 
 import com.pedropathing.tuning.autotune.Procedure;
 import com.pedropathing.tuning.autotune.Tuner;
+import com.qualcomm.robotcore.hardware.DcMotorEx;
 
 import org.firstinspires.ftc.teamcode.pedro.procedures.MecanumTuner;
 import org.firstinspires.ftc.teamcode.pedro.procedures.ThreeWheelTuner;
@@ -20,12 +22,14 @@ public class Tuning {
         return new ThreeWheelTuner();
     }
     // Tuners go here
-<<<<<<< HEAD
-    @Tuner
-    public static Procedure mecanumTuner() {
-        return new MecanumTuner();
+   // @Tuner
+   // public static Procedure mecanumTuner() {
+        //return new MecanumTuner();
+  //  }
+
+    @Tuner(name = "Flywheel PIDF")
+    public static Procedure flywheelTuner() {
+        return new FlywheelTuner();
     }
-=======
->>>>>>> be6dc1d5456328336cd1a362e07a0e4dfd5c6cec
 
 }

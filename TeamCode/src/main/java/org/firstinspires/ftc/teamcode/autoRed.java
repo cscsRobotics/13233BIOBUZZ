@@ -19,7 +19,7 @@ public class autoRed extends CyberKnightsOpMode {
             sleep(250);
             drive.setPower(0.0f,0.0f,0.0f,0.0f);//stops
             drive.setPower(1.0f, 0.0f, 0.0f, 0.0f);//drive backward
-            sleep(250);
+            sleep(170);
             drive.setPower(0.0f,0.0f,0.0f,0.0f);//stops
         }
     }
