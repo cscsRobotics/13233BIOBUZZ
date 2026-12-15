@@ -3,7 +3,12 @@ repositories {
     google() // Needed for androidx
 
     maven { url 'https://repo.dairy.foundation/releases/' }
+    maven { url = 'https://maven.brott.dev/' }
+    maven { url = 'https://jitpack.io' }
+
 }
+
+
 
 dependencies {
     implementation 'org.firstinspires.ftc:Inspection:12.0.0'
@@ -17,5 +22,13 @@ dependencies {
     implementation 'androidx.appcompat:appcompat:1.2.0'
     implementation 'com.pedropathing:revhub:3.0.2'
     implementation 'com.pedropathing:tuning:1.0.0'
+
+    // FTC-AutoTune — relay-feedback PID/PIDF auto tuner
+    implementation 'dev.ftcautotune.FtcAutoTune:pidautotuner-core:v1.4.3'
+    implementation 'dev.ftcautotune.FtcAutoTune:pidautotuner-ftc:v1.4.3'
+
+    implementation('com.acmerobotics.dashboard:dashboard:0.4.16') {
+        exclude group: 'org.firstinspires.ftc'
+    }
 }
 

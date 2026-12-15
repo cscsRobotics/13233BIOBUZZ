@@ -15,10 +15,10 @@ public class FlywheelTuner extends Procedure {
     private static final String MOTOR_NAME = "flywheel";
 
     private static final double TICKS_PER_REV = 28.0;
-    private static final double TARGET_RPM = 5700.0;
+    private static final double TARGET_RPM = 4000.0;
 
-    private static final double BASE_POWER = 0.50;
-    private static final double RELAY_AMPLITUDE = 0.15;
+    private static final double BASE_POWER = 0.75;
+    private static final double RELAY_AMPLITUDE = 0.10;
     private static final double HYSTERESIS = 50.0;
 
     private static final int CYCLES_TO_COLLECT = 6;

@@ -1,14 +1,20 @@
 package org.firstinspires.ftc.teamcode.Utils_13233;
 
+import com.acmerobotics.dashboard.config.Config;
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.hardware.DcMotorEx;
 import com.qualcomm.robotcore.hardware.HardwareMap;
 import com.qualcomm.robotcore.hardware.Servo;
-
+@Config
 public class ShooterControls {
     int yawTargetPos;
     int yawMin = 0;
     int yawMax = 296;
+
+    public static double kP = 0.00877;
+    public static double kI = 0.0;
+    public static double kD = 0.00215;
+    public static double kF = 0.00456;
 
     Servo hood;
 
@@ -30,8 +36,10 @@ public class ShooterControls {
         motor.setPower(1);
     }
 
-    public void initAllMotors(DcMotor yawMotor, DcMotor flywheel) {
+    public void initAllMotors(DcMotor yawMotor, DcMotorEx flywheel) {
         initSetToPositionMotor(yawMotor);
+        flywheel.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
+        flywheel.setVelocityPIDFCoefficients(kP,kI,kD,kF);
 
         //flywheel.setMode(DcMotor.RunMode.STOP_AND_RESET_ENCODER);
     }
@@ -73,7 +81,7 @@ public class ShooterControls {
     }
 
     public void setVelocity(DcMotorEx flywheel, boolean isActive) {
-        flywheel.setVelocity((isActive) ? 1750 : 0);//THIS IS NOT RPM ITS TICKS. 2800==6000RPM
+        flywheel.setVelocity((isActive) ? 1000 : 0);//THIS IS NOT RPM ITS TICKS. 2800==6000RPM
     }
     public void setReverseVelocity(DcMotorEx flywheel, boolean isActive) {//reverse button if ball gets stuck in throat
         flywheel.setVelocity((isActive) ? -6000 : 0);

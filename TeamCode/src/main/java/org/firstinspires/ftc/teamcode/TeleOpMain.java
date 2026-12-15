@@ -61,6 +61,8 @@ public class TeleOpMain extends CyberKnightsOpMode {
             //shooter.setReverseVelocity(motors.flywheel,gamepad2.left_bumper);//this broke the above code and i dont know why
 
             //runTransportAndShooter(gamepad2.left_bumper);
+
+            tempLoop();
             sleep(100);
         }
         // Do not place any drive code here outside the while loop (will fail inspection)

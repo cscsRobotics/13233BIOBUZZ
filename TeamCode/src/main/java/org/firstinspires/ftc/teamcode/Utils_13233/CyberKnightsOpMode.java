@@ -30,6 +30,9 @@ public abstract class CyberKnightsOpMode extends LinearOpMode {
 
     }
 
+    public void tempLoop(){
+        shooter.initAllMotors(motors.launchYaw, motors.flywheel);
+    }
     @SuppressWarnings("unused")
     public boolean triggerToBoolean(float trigger) {
         return trigger > 0.1;
